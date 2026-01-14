@@ -1,0 +1,8 @@
+{
+  "name": "Copy of HunterConnectｓ",
+  "description": "A smart hunting companion app. Scan your license to login, check hunting zones via geolocation, and share sightings of wildlife with the community.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
